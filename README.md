@@ -102,5 +102,4 @@ Tech stack
 
 Python · Ollama · Pydantic · llama3.2:3b · qwen3-embedding:0.6b · ESCO taxonomy · ChromaDB (planned)
 
-Author
-<meryem bouzoubaa>
+Author : Meryem Bouzoubaa
